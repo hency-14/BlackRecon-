@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+pydantic
+requests
+setuptools<82
+python-Wappalyzer
+motor
+bcrypt
